@@ -9,7 +9,6 @@ body {
     direction: rtl;
 }
 .dashboard{
-    background-color: lightslategray;
     height: 100vh;
     display: flex;
 }
@@ -22,68 +21,59 @@ body {
     width: 70%;
     height: 100vh;
     margin-right: 20px;
-    background-color: rgb(248, 38, 108);
 }
 .dashboard .main-content .header{
     height: 64px;
-    background-color: rgb(142, 189, 229);
 }
 .dashboard .sidebar .sidebar-header{
     height: 120px;
-    background-color: blue;
 }
 .dashboard .sidebar .sidebar-nav{
     height: 350px;
-    background-color: rgb(143, 143, 146);
+
 }
 .main-section{
     height: 100px;
-    background-color: darkblue;
 }
 .stats-grid{
-    height: 140px;
-    background-color: darkcyan;
+    height: 110px;
     display: flex;
     align-items: center;
     
 }
 .stats-grid .stat-card{
     height: 75px;
-    width: 25%;
-    margin: 0 5px;
-    background-color: darkgreen;
+    width: 33.3333333333%;
+    margin: 0 10px;
 }
 .toolbar{
-    background-color: darkgoldenrod;
     display: flex;
 }
 .toolbar .search-container{
     width: 70%;
-    background-color: aquamarine;
 }
 .toolbar .butoon-container{
     width: 30%;
     display: flex;
     align-items: center;
     justify-content: center;
-    background-color: brown;
 }
 .toolbar .butoon-container .butoon-box{
     display: flex;
     height:  35px;
     width: 60%;
-    background-color: aliceblue;
+    background-color: rgb(44, 98, 248);
     align-items: center;
     justify-content: center;
     border-radius: 7px;
+    color: #fff;
 }
 .toolbar .search-container input{
     width: 100%;
     padding: 7px 10px;
-    margin: 5px 2px;
+    margin: 5px 10px;
 }
 .task-filters{
-    background-color: rgb(41, 21, 21);
     margin-top: 5px;
     display: flex;
 }
@@ -93,5 +83,133 @@ body {
 }
 .task-card{
     display: flex;
-    background-color: rgb(222, 223, 224);
+}
+.sidebar-header h4{
+    padding-top: 30px;
+    padding-right: 20px;
+    font-size: 22px;
+}
+.sidebar-header p{
+    padding-right: 20px;
+}
+.sidebar-item{
+    padding: 15px 14px;
+}
+.sidebar-item a{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    padding: 10px 5px;
+    border-radius: 15px;
+    background-color: rgb(236, 244, 250);
+}
+.sidebar-item a span:last-child{
+    padding-right: 20px;
+}
+.sidebar-item a span:first-child{
+    padding-right: 5px;
+}
+.header{
+    display: flex;
+    align-items: center;
+    margin-right: 10px;
+}
+.header input{
+    width: 250px;
+    height: 34px;
+    padding: 10px 4px;
+    border: 0;
+    border-radius: 7px;
+    background-color: rgb(244, 245, 247);
+}
+.page-title h1{
+    margin: 20px 10px;
+}
+.page-description{margin: 20px 10px;}
+.stat-card{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.container-label{
+    font-size: 18px;
+    padding-right: 10px;
+}
+.container-label h5{
+    font-size: 20px;
+}
+.container-icon span{
+    margin-left: 9px;
+    padding: 3px;
+    border-radius: 50%;
+}
+.stat-card1{
+    background-color: rgb(252, 236, 252);
+}
+.container-icon1 span{
+    color: blueviolet;
+    background-color: rgb(215, 188, 240);
+}
+.stat-card2{
+    background-color: rgb(232, 232, 250);
+}
+.container-icon2 span{
+    color: rgb(25, 0, 255);
+    background-color: rgb(184, 177, 247);
+}
+.stat-card3{
+    background-color: #e1ffe3;
+}
+.container-icon3 span{
+    color: rgb(5, 231, 35);
+    background-color: rgb(219, 245, 220);
+}
+.search-container input{
+    border: 1px solid lightgray;
+    border-radius: 5px;
+}
+.all-tasks , .in-progress , .completed , .not-started{
+    margin: 5px 10px;
+    padding: 3px 10px;
+    border-radius: 13px;
+    border: 0;
+    color: rgb(99, 98, 98);
+}
+.all-tasks span , .in-progress span , .completed span , .not-started span{
+    padding-left: 3px;
+}
+.tasks-list{
+    margin-top: 15px;
+}
+.task-card{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 10px;
+    margin-bottom: 10px;
+    border-radius: 5px;
+    margin-left: 10px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+}
+.task-info{
+    display: flex;
+}
+.task-date{
+    font-size: 13px;
+    margin-right: 5px;
+}
+.task-delete{
+    border: 0;
+    color: red;
+    background-color: rgb(252, 226, 226);
+    padding: 3px;
+    border-radius: 5px;
+}
+.task-status{
+    border: 0;
+    padding: 3px 6px;
+    border-radius: 15px;
+    background-color: rgb(231, 229, 229);
 }
