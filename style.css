@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body {
+    font-family: "Poppins", sans-serif;
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    direction: rtl;
+}
+.dashboard{
+    background-color: lightslategray;
+    height: 100vh;
+    display: flex;
+}
+.dashboard .sidebar{
+    width: 30%;
+    height: 100vh;
+    background-color: aliceblue;
+}
+.dashboard .main-content{
+    width: 70%;
+    height: 100vh;
+    margin-right: 20px;
+    background-color: rgb(248, 38, 108);
+}
+.dashboard .main-content .header{
+    height: 64px;
+    background-color: rgb(142, 189, 229);
+}
+.dashboard .sidebar .sidebar-header{
+    height: 120px;
+    background-color: blue;
+}
+.dashboard .sidebar .sidebar-nav{
+    height: 350px;
+    background-color: rgb(143, 143, 146);
+}
+.main-section{
+    height: 100px;
+    background-color: darkblue;
+}
+.stats-grid{
+    height: 140px;
+    background-color: darkcyan;
+    display: flex;
+    align-items: center;
+    
+}
+.stats-grid .stat-card{
+    height: 75px;
+    width: 25%;
+    margin: 0 5px;
+    background-color: darkgreen;
+}
+.toolbar{
+    background-color: darkgoldenrod;
+    display: flex;
+}
+.toolbar .search-container{
+    width: 70%;
+    background-color: aquamarine;
+}
+.toolbar .butoon-container{
+    width: 30%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: brown;
+}
+.toolbar .butoon-container .butoon-box{
+    display: flex;
+    height:  35px;
+    width: 60%;
+    background-color: aliceblue;
+    align-items: center;
+    justify-content: center;
+    border-radius: 7px;
+}
+.toolbar .search-container input{
+    width: 100%;
+    padding: 7px 10px;
+    margin: 5px 2px;
+}
+.task-filters{
+    background-color: rgb(41, 21, 21);
+    margin-top: 5px;
+    display: flex;
+}
+.task-filters > * {
+    display: flex;
+    align-items: center;
+}
+.task-card{
+    display: flex;
+    background-color: rgb(222, 223, 224);
+}
